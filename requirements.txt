@@ -1,0 +1,5 @@
+numpy
+pymupdf
+fastembed
+google-genai
+python-dotenv

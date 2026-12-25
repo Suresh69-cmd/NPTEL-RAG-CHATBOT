@@ -1,0 +1,27 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local logs and editor metadata
+*.log
+.DS_Store
+.vscode/
+
+# Personal study documents
+pdf_folder/*.pdf
+pdf_folder/**/*.pdf
+
+understand.md
